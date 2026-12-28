@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: Pqt_pruebas_pip
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/Pytheiller-18/Prueba-de-releases.git
+Author: Heiller Tamayo
+Author-email: heillertamayo@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary

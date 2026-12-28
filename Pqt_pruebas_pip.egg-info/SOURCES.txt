@@ -1,0 +1,7 @@
+README.md
+setup.py
+Pqt_pruebas_pip/__init__.py
+Pqt_pruebas_pip.egg-info/PKG-INFO
+Pqt_pruebas_pip.egg-info/SOURCES.txt
+Pqt_pruebas_pip.egg-info/dependency_links.txt
+Pqt_pruebas_pip.egg-info/top_level.txt
